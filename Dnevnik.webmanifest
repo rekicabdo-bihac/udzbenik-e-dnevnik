@@ -1,0 +1,13 @@
+{
+  "name": "Dnevnik",
+  "short_name": "Dnevnik",
+  "description": "E-dnevnik mekteba: učenici, prisustvo i napredak",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2ead8",
+  "theme_color": "#135b46",
+  "icons": [
+    {"src": "./Dnevnik-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
